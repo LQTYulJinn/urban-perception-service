@@ -1,0 +1,56 @@
+{
+  "execution_status": "never executed",
+  "notebooks": [
+    {
+      "path": "01_pointpillars_nuscenes_mini.ipynb",
+      "task": "pointpillars",
+      "lock": "requirements-pointpillars.lock",
+      "accelerator": "GPU T4 x2 (GPU 0 only)",
+      "internet": true,
+      "inputs": "private Kaggle dataset holding official nuScenes v1.0-mini, or ACCEPT_NUSCENES_TERMS=True",
+      "pins": [
+        "fe25f7a51d36e3702f961e198894580d83c4387b",
+        "mmcv/dist/cu121/torch2.1/index.html",
+        "20210826_104936-fca299c1.pth"
+      ],
+      "outputs": [
+        "metrics.json",
+        "split.json",
+        "config.json",
+        "timings.json",
+        "run_status.json",
+        "pip_freeze.txt",
+        "nusc_eval/pred_instances_3d/metrics_summary.json",
+        "nusc_eval/pred_instances_3d/results_nusc.json"
+      ]
+    },
+    {
+      "path": "02_yolo_bytetrack_zones.ipynb",
+      "task": "tracking",
+      "lock": "requirements-tracking.lock",
+      "accelerator": "GPU T4 x2 (GPU 0 only)",
+      "internet": true,
+      "inputs": "none; downloads a pinned CC BY 4.0 clip and AGPL-3.0 YOLO11n weights",
+      "pins": [
+        "57978890822836f2b4743852f04f62fc511757e4",
+        "9d0f1cf5abf897db23bce9138697ffee92194ce8",
+        "releases/download/v8.3.0/yolo11n.pt"
+      ],
+      "outputs": [
+        "tracks.csv",
+        "reassociation.json",
+        "zone_counts.json",
+        "counts_request.json",
+        "metrics.json",
+        "config.json",
+        "timings.json",
+        "run_status.json",
+        "pip_freeze.txt",
+        "zones_preview.png",
+        "annotated.mp4",
+        "bytetrack.yaml",
+        "ATTRIBUTION.txt"
+      ]
+    }
+  ]
+}

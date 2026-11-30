@@ -1,0 +1,13 @@
+{
+  "note": "Synthetic hand-written detections for tests and demos. Not model output.",
+  "frames": {
+    "frame-0001": [
+      {"track_id": 1, "vehicle_class": "car", "confidence": 0.9, "zone": "left", "bbox_xyxy": [10, 20, 110, 90]},
+      {"track_id": 2, "vehicle_class": "truck", "confidence": 0.8, "zone": "right", "bbox_xyxy": [300, 40, 460, 150]}
+    ],
+    "frame-0002": [
+      {"track_id": 1, "vehicle_class": "car", "confidence": 0.88, "zone": "left", "bbox_xyxy": [18, 22, 118, 92]}
+    ],
+    "frame-empty": []
+  }
+}

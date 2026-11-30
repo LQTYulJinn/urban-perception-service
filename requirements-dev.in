@@ -1,0 +1,6 @@
+-r requirements.in
+pytest
+httpx
+fakeredis
+nbformat
+ruff

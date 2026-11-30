@@ -1,0 +1,16 @@
+# Python 3.10 venv on Kaggle. PyPI torch 2.1.0 Linux wheels are CUDA 12.1 builds.
+# mmcv==2.1.0 is installed separately from the OpenMMLab cu121/torch2.1 wheel index.
+torch==2.1.0
+torchvision==0.16.0
+mmengine==0.10.5
+mmdet==3.2.0
+mmdet3d==1.4.0
+nuscenes-devkit==1.1.11
+numpy==1.23.5
+numba==0.57.1
+opencv-python==4.8.1.78
+open3d==0.18.0
+shapely==1.8.5.post1
+matplotlib==3.5.3
+yapf==0.40.1
+setuptools==69.5.1
