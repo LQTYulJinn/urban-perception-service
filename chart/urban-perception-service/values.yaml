@@ -1,0 +1,16 @@
+# No image is published. Build it locally and load or push it to your own registry.
+image:
+  repository: urban-perception-service
+  tag: local
+  pullPolicy: IfNotPresent
+replicas: 1
+# OTLP/HTTP base URL, for example http://jaeger:4318. Empty disables tracing export.
+otlpEndpoint: ""
+redis:
+  # In-cluster ephemeral cache. Set enabled=false and externalUrl to use your own.
+  enabled: true
+  image: redis:7.4-alpine
+  externalUrl: ""
+resources:
+  requests: {cpu: 50m, memory: 96Mi}
+  limits: {memory: 256Mi}
